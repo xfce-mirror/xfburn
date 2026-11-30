@@ -58,7 +58,7 @@ msgstr "Datu kompilācija"
 
 #: xfburn/xfburn-adding-progress.c:71
 msgid "Adding files to the composition"
-msgstr "Pievieno failus kompilācijai"
+msgstr "Pievieno datnes kompilācijai"
 
 #: xfburn/xfburn-adding-progress.c:85
 msgid "Cancel"
@@ -168,7 +168,7 @@ msgstr "Dzēš disku..."
 #: xfburn/xfburn-burn-data-composition-base-dialog.c:377
 #: xfburn/xfburn-perform-burn.c:463
 msgid "Done"
-msgstr "Paveikts"
+msgstr "Gatavs"
 
 #: xfburn/xfburn-blank-dialog.c:386 xfburn/xfburn-perform-burn.c:470
 #: xfburn/xfburn-progress-dialog.c:627
@@ -239,7 +239,7 @@ msgstr "_Ierakstīt kompilāciju"
 #: xfburn/xfburn-burn-data-composition-base-dialog.c:335
 #, c-format
 msgid "Could not create destination ISO file: %s"
-msgstr "Neizdevās izveidot mērķa ISO failu: %s"
+msgstr "Neizdevās izveidot mērķa ISO datni: %s"
 
 #: xfburn/xfburn-burn-data-composition-base-dialog.c:342
 msgid "Writing ISO..."
@@ -276,7 +276,7 @@ msgstr "Ierakstāmais attēls"
 
 #: xfburn/xfburn-burn-image-dialog.c:146
 msgid "All files"
-msgstr "Visi faili"
+msgstr "Visas datnes"
 
 #: xfburn/xfburn-burn-image-dialog.c:150
 msgid "Disc images"
@@ -345,7 +345,7 @@ msgstr "Neizdevās iegūt attēla izmēru"
 msgid ""
 "Make sure you selected a valid file and you have the proper permissions to "
 "access it."
-msgstr "Pārliecinieties, ka izvēlējāties derīgu failu un jums ir atbilstošas atļaujas tam piekļūt."
+msgstr "Pārliecinieties, ka izvēlējāties derīgu datni un jums ir atbilstošas atļaujas tam piekļūt."
 
 #: xfburn/xfburn-compositions-notebook.c:97
 msgid "Audio composition"
@@ -408,7 +408,7 @@ msgstr "Pievienot"
 
 #: xfburn/xfburn-data-composition.c:278 xfburn/xfburn-audio-composition.c:277
 msgid "Add the selected file(s) to the composition"
-msgstr "Pievienot atlasītos failus kompilācijai"
+msgstr "Pievienot atlasītās datnes kompilācijai"
 
 #: xfburn/xfburn-data-composition.c:280 xfburn-popup-menus.ui:7
 msgid "Create directory"
@@ -425,7 +425,7 @@ msgstr "Noņemt"
 
 #: xfburn/xfburn-data-composition.c:285 xfburn/xfburn-audio-composition.c:282
 msgid "Remove the selected file(s) from the composition"
-msgstr "Noņemt atlasītos failus no kompilācijas"
+msgstr "Noņemt atlasītās datnes no kompilācijas"
 
 #: xfburn/xfburn-data-composition.c:287 xfburn/xfburn-audio-composition.c:284
 msgid "Clear"
@@ -453,12 +453,12 @@ msgstr "Lokālais ceļš"
 
 #: xfburn/xfburn-data-composition.c:610
 msgid "You must give a name to the file."
-msgstr "Failam jādod nosaukums."
+msgstr "Datnei jādod nosaukums."
 
 #: xfburn/xfburn-data-composition.c:619 xfburn/xfburn-data-composition.c:1052
 #: xfburn/xfburn-audio-composition.c:859
 msgid "A file with the same name is already present in the composition."
-msgstr "Kompilācijā jau ir fails ar tādu pašu nosaukumu."
+msgstr "Kompilācijā jau ir datne ar tādu pašu nosaukumu."
 
 #: xfburn/xfburn-data-composition.c:733 xfburn/xfburn-data-composition.c:734
 #: xfburn/xfburn-data-composition.c:736
@@ -477,7 +477,7 @@ msgstr "Dati %s~%d"
 msgid ""
 "%s cannot be added to the composition, because it exceeds the maximum "
 "allowed file size for iso9660."
-msgstr "%s nevar pievienot kompilācijai, jo tas pārsniedz iso9660 maksimālo atļauto faila izmēru."
+msgstr "%s nevar pievienot kompilācijai, jo tas pārsniedz iso9660 maksimālo atļauto datnes izmēru."
 
 #: xfburn/xfburn-data-composition.c:1138
 #, c-format
@@ -504,7 +504,7 @@ msgstr "Jūs gatavojaties pievienot kompilācijai savu mājas mapi. Tas, vistica
 msgid ""
 "A file named \"%s\" already exists in this directory, the file hasn't been "
 "added."
-msgstr "Šajā mapē jau ir fails ar nosaukumu „%s”, fails netika pievienots."
+msgstr "Šajā mapē jau ir datne ar nosaukumu „%s”, datne netika pievienota."
 
 #: xfburn/xfburn-data-composition.c:1793
 #, c-format
@@ -530,11 +530,11 @@ msgstr "%s: %s (kods %X)"
 #: xfburn/xfburn-data-composition.c:1819
 #, c-format
 msgid "Duplicate filename '%s' for '%s'"
-msgstr "Dublēts faila nosaukums „%s” elementam „%s”"
+msgstr "Dublēts datnes nosaukums „%s” elementam „%s”"
 
 #: xfburn/xfburn-data-composition.c:1884
 msgid "Error(s) occurred while adding files"
-msgstr "Pievienojot failus, radās kļūda(s)"
+msgstr "Pievienojot datnes, radās kļūda(s)"
 
 #: xfburn/xfburn-data-composition.c:1888
 msgid "OK"
@@ -677,7 +677,7 @@ msgstr "Mape"
 
 #: xfburn/xfburn-directory-browser.c:95
 msgid "File"
-msgstr "Fails"
+msgstr "Datne"
 
 #: xfburn/xfburn-directory-browser.c:110
 msgid "Type"
@@ -685,7 +685,7 @@ msgstr "Tips"
 
 #: xfburn/xfburn-fs-browser.c:67 xfburn/xfburn-fs-browser.c:276
 msgid "Filesystem"
-msgstr "Failu sistēma"
+msgstr "Datņu sistēma"
 
 #. load the user's home dir
 #: xfburn/xfburn-fs-browser.c:255
@@ -701,7 +701,7 @@ msgstr "Neizdevās atmontēt „%s”. Diskdzini nevar izmantot ierakstīšanai.
 #. || G_OPTION_FLAG_FILENAME
 #: xfburn/xfburn-main.c:74
 msgid "Open the burn image dialog, optionally followed by the image filename"
-msgstr "Atvērt attēla ierakstīšanas dialoglodziņu, neobligāti ar attēla faila nosaukumu"
+msgstr "Atvērt attēla ierakstīšanas dialoglodziņu, neobligāti ar attēla datnes nosaukumu"
 
 #: xfburn/xfburn-main.c:76
 msgid "Open the blank disc dialog"
@@ -711,13 +711,13 @@ msgstr "Atvērt diska dzēšanas dialoglodziņu"
 msgid ""
 "Start a data composition, optionally followed by files/directories to be "
 "added to the composition"
-msgstr "Sākt datu kompilāciju, neobligāti ar kompilācijai pievienojamiem failiem/mapēm"
+msgstr "Sākt datu kompilāciju, neobligāti ar kompilācijai pievienojamām datnēm/mapēm"
 
 #: xfburn/xfburn-main.c:80
 msgid ""
 "Start an audio composition, optionally followed by files/directories to be "
 "added to the composition"
-msgstr "Sākt audio kompilāciju, neobligāti ar kompilācijai pievienojamiem failiem/mapēm"
+msgstr "Sākt audio kompilāciju, neobligāti ar kompilācijai pievienojamām datnēm/mapēm"
 
 #: xfburn/xfburn-main.c:82
 msgid ""
@@ -728,7 +728,7 @@ msgstr "Izvēlēties pārkodētāju; palaidiet ar --transcoder=list, lai redzēt
 msgid ""
 "Start the file browser in the specified directory, or the current directory "
 "if none is specified (the default is to start in your home directory)"
-msgstr "Startēt failu pārlūku norādītajā mapē vai, ja tā nav norādīta, pašreizējā mapē (pēc noklusējuma startē jūsu mājas mapē)"
+msgstr "Startēt datņu pārlūku norādītajā mapē vai, ja tā nav norādīta, pašreizējā mapē (pēc noklusējuma startē jūsu mājas mapē)"
 
 #: xfburn/xfburn-main.c:86
 msgid "Display program version and exit"
@@ -776,7 +776,7 @@ msgstr "Neizdevās inicializēt pārkodētāju %s: %s\n\t(tiek izmantota pamata 
 #: xfburn/xfburn-main.c:364
 #, c-format
 msgid "Image file '%s' does not exist."
-msgstr "Attēla fails „%s” neeksistē."
+msgstr "Attēla datne „%s” neeksistē."
 
 #: xfburn/xfburn-main-window.c:197
 msgid "New data composition"
@@ -800,7 +800,7 @@ msgstr "Atsvaidzināt"
 
 #: xfburn/xfburn-main-window.c:213
 msgid "Refresh file list"
-msgstr "Atsvaidzināt failu sarakstu"
+msgstr "Atsvaidzināt datņu sarakstu"
 
 #: xfburn/xfburn-main-window.c:371
 msgid "Another cd burning GUI"
@@ -940,15 +940,15 @@ msgstr "Izejot _iztīrīt pagaidu mapi"
 
 #: xfburn/xfburn-preferences-dialog.c:153
 msgid "File browser"
-msgstr "Failu pārlūks"
+msgstr "Datņu pārlūks"
 
 #: xfburn/xfburn-preferences-dialog.c:157
 msgid "Show _hidden files"
-msgstr "Rādīt _slēptos failus"
+msgstr "Rādīt _slēptās datnes"
 
 #: xfburn/xfburn-preferences-dialog.c:162
 msgid "Show human_readable filesizes"
-msgstr "Rādīt failu izmērus _cilvēkam lasāmā formā"
+msgstr "Rādīt datņu izmērus _cilvēkam lasāmā formā"
 
 #: xfburn/xfburn-preferences-dialog.c:172
 #: xfburn/xfburn-preferences-dialog.c:183
@@ -1089,7 +1089,7 @@ msgstr "_Saglabāt"
 
 #: xfburn/xfburn-utils.c:168
 msgid "File(s) to add to composition"
-msgstr "Kompilācijai pievienojamie faili"
+msgstr "Kompilācijai pievienojamās datnes"
 
 #: xfburn/xfburn-welcome-tab.c:98
 msgid "Welcome to Xfburn!"
@@ -1102,7 +1102,7 @@ msgstr "<big>Ierakstīt _attēlu</big>"
 
 #: xfburn/xfburn-welcome-tab.c:118
 msgid "Burn a prepared composition, i.e. an .ISO file"
-msgstr "Ierakstīt sagatavotu kompilāciju, t. i., .ISO failu"
+msgstr "Ierakstīt sagatavotu kompilāciju, t. i., .ISO datni"
 
 #: xfburn/xfburn-welcome-tab.c:123
 msgid "<big>New _Data Composition</big>"
@@ -1110,7 +1110,7 @@ msgstr "<big>Jauna _datu kompilācija</big>"
 
 #: xfburn/xfburn-welcome-tab.c:123
 msgid "Create a new data disc with the files of your choosing"
-msgstr "Izveidot jaunu datu disku ar jūsu izvēlētajiem failiem"
+msgstr "Izveidot jaunu datu disku ar jūsu izvēlētajām datnēm"
 
 #: xfburn/xfburn-welcome-tab.c:128
 msgid "<big>_Blank Disc</big>"
@@ -1137,7 +1137,7 @@ msgstr "gstreamer"
 
 #: xfburn/xfburn-audio-composition.c:290
 msgid "What files can get burned to an audio CD?"
-msgstr "Kādus failus var ierakstīt audio CD?"
+msgstr "Kādus datnes var ierakstīt audio CD?"
 
 #: xfburn/xfburn-audio-composition.c:319
 msgid "Pos"
@@ -1149,7 +1149,7 @@ msgstr "Ilgums"
 
 #: xfburn/xfburn-audio-composition.c:323
 msgid "Filename"
-msgstr "Faila nosaukums"
+msgstr "Datnes nosaukums"
 
 #: xfburn/xfburn-audio-composition.c:447
 msgid "Cannot burn audio onto a DVD."
@@ -1190,17 +1190,17 @@ msgid ""
 "compositions from different types of\n"
 "audio files, please compile with\n"
 "gstreamer support."
-msgstr "Pamata pārkodētājs ir iebūvēts,\nun tam nav vajadzīga neviena bibliotēka.\nTaču tas var apstrādāt tikai nesaspiestus\n.wav failus.\nJa vēlaties veidot audio\nkompilācijas no dažādu tipu\naudio failiem, lūdzu, kompilējiet ar\ngstreamer atbalstu."
+msgstr "Pamata pārkodētājs ir iebūvēts,\nun tam nav vajadzīga neviena bibliotēka.\nTaču tas var apstrādāt tikai nesaspiestas\n.wav datnes.\nJa vēlaties veidot audio\nkompilācijas no dažādu tipu\naudio datnēm, lūdzu, kompilējiet ar\ngstreamer atbalstu."
 
 #: xfburn/xfburn-transcoder-basic.c:149
 #, c-format
 msgid "File %s does not have a .wav extension"
-msgstr "Failam %s nav paplašinājuma .wav"
+msgstr "Datnei %s nav paplašinājuma .wav"
 
 #: xfburn/xfburn-transcoder-basic.c:154
 #, c-format
 msgid "File %s does not contain uncompressed PCM wave audio"
-msgstr "Failā %s nav nesaspiesta PCM wave audio"
+msgstr "Datnē %s nav nesaspiesta PCM wave audio"
 
 #: xfburn/xfburn-transcoder-basic.c:160
 #, c-format
@@ -1229,11 +1229,11 @@ msgid ""
 "You do not have a decoder installed to handle this file.\n"
 "Probably you need to look at the gst-plugins-* packages\n"
 "for the necessary plugins.\n"
-msgstr "Trūkst %s.\n\nNav instalēts dekodētājs šī faila apstrādei.\nIespējams, vajadzīgie spraudņi jāmeklē\npakotnēs gst-plugins-*.\n"
+msgstr "Trūkst %s.\n\nNav instalēts dekodētājs šīs datnes apstrādei.\nIespējams, vajadzīgie spraudņi jāmeklē\npakotnēs gst-plugins-*.\n"
 
 #: xfburn/xfburn-transcoder-gst.c:535
 msgid "File content has a decoder but is not audio."
-msgstr "Faila saturam ir dekodētājs, taču tas nav audio."
+msgstr "Datnes saturam ir dekodētājs, taču tas nav audio."
 
 #: xfburn/xfburn-transcoder-gst.c:578
 msgid ""
@@ -1245,7 +1245,7 @@ msgid ""
 "If an audio file is not recognized, make sure\n"
 "that you have the 'good','bad', and 'ugly'\n"
 "gstreamer plugin packages installed."
-msgstr "Gstreamer pārkodētājs audio kompilāciju veidošanai\nizmanto gstreamer bibliotēku.\n\nBūtībā jābūt atbalstītiem visiem audio failiem,\nja ir instalēti pareizie spraudņi.\nJa audio fails netiek atpazīts, pārliecinieties,\nka ir instalētas gstreamer spraudņu pakotnes\n„good”, „bad” un „ugly”."
+msgstr "Gstreamer pārkodētājs audio kompilāciju veidošanai\nizmanto gstreamer bibliotēku.\n\nBūtībā jābūt atbalstītiem visiem audio datnēm,\nja ir instalēti pareizie spraudņi.\nJa audio datne netiek atpazīta, pārliecinieties,\nka ir instalētas gstreamer spraudņu pakotnes\n„good”, „bad” un „ugly”."
 
 #: xfburn/xfburn-transcoder-gst.c:618
 msgid "No information available on which plugin is required."
@@ -1359,7 +1359,7 @@ msgstr "libburn PACKET bloku tipi"
 
 #: xfburn.ui:5
 msgid "_Files"
-msgstr "_Faili"
+msgstr "_Datnes"
 
 #: xfburn.ui:8
 msgid "New _data composition"
@@ -1399,7 +1399,7 @@ msgstr "Rādīt rīkjoslas"
 
 #: xfburn.ui:66
 msgid "Show Filebrowser"
-msgstr "Rādīt failu pārlūku"
+msgstr "Rādīt datņu pārlūku"
 
 #: xfburn.ui:73
 msgid "_Help"
