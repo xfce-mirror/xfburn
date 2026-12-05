@@ -46,7 +46,6 @@ else
 endif
 
 libm = cc.find_library('m', required: true)
-xsltproc = find_program('xsltproc', required: true)
 
 feature_cflags = []
 
@@ -190,7 +189,6 @@ install_data(
 )
 
 subdir('desktop-integration')
-subdir('docs')
 subdir('icons')
 subdir('po')
 subdir('xfburn')
