@@ -1,150 +1,61 @@
-xfburn
-======
+[![License](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://gitlab.xfce.org/apps/xfburn/-/blob/master/COPYING)
 
-[xfburn's website](https://docs.xfce.org/apps/xfburn/start)
+# xfburn
 
-An easy to use burning software for the Xfce desktop environment (but of
-course will work with others). It uses libburn and libisofs as a backend, in
-difference to most other GUI programs at the moment. Visit
-https://dev.lovelyhq.com/libburnia/web/wiki for more information about these libraries.
+Xfburn is a simple CD/DVD/Blu-ray graphical burning tool based on
+[libburnia](https://dev.lovelyhq.com/libburnia/web/wiki), which is a set of
+libraries and CLI apps. It can blank or erase rewritable media (CD-RW/DVD-RW),
+create and burn ISO images and audio CDs, as well as burn personal compositions
+of data to either CD or DVD.
 
-Functionality
-=============
+## Homepage
 
-xfburn is still a new program, and does not yet do all common burning related
-tasks.
+[Xfburn documentation](https://docs.xfce.org/apps/xfburn/start)
 
-Currently implemented is:
- * Create data compositions
-  - Burn to CD, DVD, or BluRay (BD)
-  - Create ISO images
- * Burn ISO images
- * Create and burn audio CDs
- * Blank discs
- * Format and deformat DVD-RW discs
+### Changelog
 
-At this time there is no multi-session support.
+See [NEWS](https://gitlab.xfce.org/apps/xfburn/-/blob/master/NEWS) for details
+on changes and fixes made in the current release.
 
-Note: Stream Recording disables error management for BD only, which increases
-the burning speed. Using it seems to be the best option since discs with
-errors tend to fail even when stream recording is disabled.
+### Source Code Repository
 
-------------------------
-Audio CD support details
-------------------------
+[Xfburn source code](https://gitlab.xfce.org/apps/xfburn)
 
-Included are two transcoders: basic, which just passes through uncompressed
-wav data, and gst (gstreamer), which can decode any audio file for which a
-gstreamer plugin is present.
+### Download a Release Tarball
 
-The basic transcoder:
-- - - - - - - - - - -
-Only CD-quality, uncompressed (PCM) Wave files can be added to an audio
-compilation. Use i.e. your favorite audio player with a disc writer output
-mode / plugin to decompress your existing audio files. If .wav files are added
-to the compilation, their headers get checked to make sure they are of the
-right format. Note that this check is not very well tested (in particular it's
-not likely to work on big-endian machines like PowerPC). It does not require
-any external libraries
+[Xfburn archive](https://archive.xfce.org/src/apps/xfburn)
+    or
+[Xfburn tags](https://gitlab.xfce.org/apps/xfburn/-/tags)
 
-The gst transcoder:
-- - - - - - - - - -
-Based on the gstreamer library, it can decode pretty much any audio content,
-as long as you have the appropriate plugins installed. Note that by default
-most distributions do _not_ install these plugins. But a simple search for
-gstreamer plugins in your package manager should quickly allow you to install
-them.
+### Required Packages
 
-You can at startup switch between the transcoders, see the command line help
-for more information.
+For the required and optional packages, and their minimum versions, see the
+[`meson.build`](./meson.build) file in the source code repository or in the
+release tarball.
 
+### Installation
 
-Requirements
-============
- * libisofs version 0.6.2 or newer
- * libburn version 0.4.2 or newer
-    * WARNING: libburn 0.4.2 - 0.5.4 are API compatible, but might trigger
-            an error in libburn's fifo code.
-            RECOMMENDED is version 0.5.6 or newer, where the bug was fixed.
+From source code repository:
 
-Optional, but highly recommended
---------------------------------
- * gstreamer  (1.0+, required for burning audio CDs from compressed music
-               files)
-    * gstreamer pbutils (they usually come with gstreamer as far as I know)
-    * gstreamer plugins (look for the good, the bad and the ugly plugin pack,
-                         most likely you want all of these)
+    % cd xfburn
+    % meson setup build
+    % meson compile -C build
+    % meson install -C build
 
-Let the **highly recommended** part be highlighted once more. Of course
-gstreamer will not matter if you do not plan on burning audio CDs, but the
-other two libraries will come in handy in almost all situations.
+From release tarball:
 
-The author works with both hal and thunar-vfs enabled, so there might be the
-occasional bug that breaks compilation without these components. Xfburn should
-work without these optional components, but it is not well tested at all.
-Should something not compile or work as expected, please report a bug, and it
-will get fixed.
+    % tar xf xfburn-<version>.tar.bz2
+    % cd xfburn-<version>
+    % meson setup build
+    % meson compile -C build
+    % meson install -C build
 
-Future Plans
-============
+### Uninstallation
 
-Missing functionality that would be nice to have:
- * Save and load compositions
- * Verification
- * Copy discs (needs backend support)
- * Automatic checksum creation
- * Plugin support
+    % ninja uninstall -C build
 
-There is no, and never will be, a timeline for these. Let us know if you think
-something is missing on this list. If you really need something implemented,
-feel free to help us out :-).
+### Reporting Bugs
 
-At present development is in maintenance mode, as the author does not have a
-lot of time.
-
-
-Bugs & Feedback
-===============
-
-Any comments are welcome! We aim to make xfburn a very easily usable program.
-So if you think something could be implemented differently, feel free to speak
-up and it will be considered. Please send any feedback to xfburn@xfce.org, or
-use the Xfce mailing lists. Bugs are best placed in the [Xfce bugtracker](https://gitlab.xfce.org/apps/xfburn/).
-
-Debugging
----------
-
-If xfburn crashes, freezes, or somehow makes no progress for you, then you can
-help greatly in debugging the problem. It does require you to build xfburn from
-the sources, and to install gdb. If you can handle that, here are the exact
-instructions:
-
-1) Rebuild xfburn with debugging support - grab the sources, and run:
-   ```
-   $ meson setup build
-   $ meson compile -C build
-   ```
-2) Enable core dumps, then run xfburn until it hangs, or crashes:
-   ```
-   $ ulimit -c unlimited; xfburn/xfburn 2>&1 | tee xfburn.output
-   ```
-3) From another terminal, kill xfburn (only if it hasn't crashed already, of course)
-   ```
-   $ kill -SEGV `pidof xfburn` 
-   ```
-4) Get a backtrace from the coredump:
-   ```
-   $ gdb xfburn/xfburn core.32270 --batch -ex 'thread apply all bt' > xfburn.backtrace
-   ```
-   (Note that sometimes the core.xxxxxx file is just called core, and that 32270 is
-    just an arbitrary number which was the process id - yours will be different)
-5) Open up a bug report at our [issue tracker](https://gitlab.xfce.org/apps/xfburn/) for xfburn, and add
-   both the xfburn.output and the xfburn.backtrace files to it. Done!
-   There is no need to attach the core dump, as it is heavily system dependent.
-
-
-License
-=======
-
-This program is released under the GNU GPL version 2 or newer. See COPYING for
-the full text of the license.
+Visit the [reporting bugs](https://docs.xfce.org/apps/xfburn/bugs) page to view
+currently open bug reports and instructions on reporting new bugs or submitting
+bugfixes.
