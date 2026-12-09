@@ -54,44 +54,8 @@ From release tarball:
 
     % ninja uninstall -C build
 
-#### Debugging
-
-If xfburn crashes, freezes, or somehow makes no progress for you, then you can
-help greatly in debugging the problem. It does require you to build xfburn from
-the sources, and to install gdb. If you can handle that, here are the exact
-instructions:
-
-1. Rebuild xfburn with debugging support - grab the sources, and run:
-   ```
-   $ meson setup build
-   $ meson compile -C build
-   ```
-2. Enable core dumps, then run xfburn until it hangs, or crashes:
-   ```
-   $ ulimit -c unlimited; xfburn/xfburn 2>&1 | tee xfburn.output
-   ```
-3. From another terminal, kill xfburn (only if it hasn't crashed already, of course):
-   ```
-   $ kill -SEGV `pidof xfburn`
-   ```
-4. Get a backtrace from the coredump:
-   ```
-   $ gdb xfburn/xfburn core.32270 --batch -ex 'thread apply all bt' > xfburn.backtrace
-   ```
-   (Note that sometimes the core.xxxxxx file is just called core, and that 32270
-   is just an arbitrary number which was the process id - yours will be different.)
-5. When opening a bug report, and add both the xfburn.output and the
-   xfburn.backtrace files to it. Done! There is no need to attach the core
-   dump, as it is heavily system dependent.
-
 ### Reporting Bugs
 
 Visit the [reporting bugs](https://docs.xfce.org/apps/xfburn/bugs) page to view
 currently open bug reports and instructions on reporting new bugs or submitting
 bugfixes.
-
-### License
-
-This program is released under the GNU GPL version 2 or newer. See
-[COPYING](https://gitlab.xfce.org/apps/xfburn/-/blob/master/COPYING) for the
-full text of the license.
