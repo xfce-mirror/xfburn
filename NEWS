@@ -1,3 +1,63 @@
+0.8.1 (2026-12-22)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- I18n: Update po/LINGUAS list
+- Remove Debugging and License sections
+- Update README.md and remove old text files
+- Remove man page
+- Move Hunter Turcin to retired maintainers
+- disc-usage: Reintroduce constructor virtual function override
+- Fix wrong button label
+- gobject-linter: Fix unnecessary_null_check
+- Fix previous commit
+- Use gst_object_unref instead of g_object_unref on Gst objects
+- Remove floating flag before releasing Gst objects
+- I18n: Update po/LINGUAS list
+- build: Add missing libxfce4ui version checks
+- Fix wrong parent type
+- scan-build: Fix core.NullDereference
+- scan-build: Fix unix.Malloc
+- scan-build: Fix deadcode.DeadStores
+- gcc-analyzer: Fix -Wanalyzer-null-dereference
+- gcc-analyzer: Fix -Wanalyzer-null-argument
+- cppcheck: Fix duplicateExpression
+- cppcheck: Fix memleak
+- cppcheck: Fix AssignmentIntegerToAddress
+- cppcheck: Fix leakReturnValNotUsed
+- cppcheck: Fix redundantInitialization
+- cppcheck: Fix nullPointerRedundantCheck
+- cppcheck: Fix invalidPrintfArgType_sint
+- cppcheck: Fix unusedStructMember
+- cppcheck: Fix unreadVariable
+- cppcheck: Fix constParameter
+- cppcheck: Fix unreachableCode
+- gobject-linter: Fix signal_canonical_name
+- gobject-linter: Fix property_switch_exhaustiveness
+- gobject-linter: Fix untranslated_string
+- gobject-linter: Fix missing_implementation
+- gobject-linter: Fix use_g_strlcpy
+- gobject-linter: Fix g_param_spec_static_strings
+- gobject-linter: Fix strcmp_explicit_comparison
+- gobject-linter: Fix inconsistent_function_signature
+- gobject-linter: Fix g_error_init
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix use_clear_functions
+- Normalize type declaration/definition
+- Add missing chain up to parent class
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- Remove autotools build
+- Translation Updates:
+  Albanian, Arabic, Armenian (Armenia), Basque, Belarusian, Bulgarian,
+  Catalan, Chinese (China), Chinese (Taiwan), Croatian, Czech, Danish,
+  Dutch, Eastern Armenian, English (Australia), English (United
+  Kingdom), Esperanto, Estonian, Finnish, French, Galician, Georgian,
+  German, Greek, Hebrew, Hungarian, Icelandic, Indonesian, Interlingue,
+  Italian, Japanese, Kazakh, Korean, Lao, Latvian, Lithuanian, Malay,
+  Norwegian Bokmål, Occitan (post 1500), Polish, Portuguese, Portuguese
+  (Brazil), Romanian, Russian, Serbian, Slovak, Slovenian, Spanish,
+  Swedish, Thai, Turkish, Ukrainian, Uyghur, Vietnamese
+
 0.8.0 (2025-06-18)
 =====
 - Add support for Meson
